@@ -6,10 +6,10 @@ Codename: stable
 Architectures: aarch64
 Components: main
 Description: Custom packages for Nova IDE
-Date: Sun, 13 Dec 2026 11:15:19 UTC
+Date: Sun, 20 Dec 2026 03:16:24 UTC
 MD5Sum:
- 17907596fd1d303727dbee9b2975b72d 87848 main/binary-aarch64/Packages
- bbe6214c30053ea475cf0e59cee8d4c2 16771 main/binary-aarch64/Packages.gz
+ 6f088a84401c0d14772204aa03d84591 87848 main/binary-aarch64/Packages
+ 0b15995b554591d29671634c91a81316 16771 main/binary-aarch64/Packages.gz
 SHA256:
- c99c13d2d9af649c498ce5d3d616abf29d4270be531121dd9741a2d25d197ea2 87848 main/binary-aarch64/Packages
- d48a29d1f78e4aba211f03c358f4a23eb8ada4729ac02277a61ee19ac62826bc 16771 main/binary-aarch64/Packages.gz
+ 1b9b541f331c59f8e7511f3fa72dfa97e1f533bc616d19621defcc0d36af2e27 87848 main/binary-aarch64/Packages
+ 35c54b95b8f6b43429764ba876211dfaeb7957e44edc04fb5559b01ea669219b 16771 main/binary-aarch64/Packages.gz
